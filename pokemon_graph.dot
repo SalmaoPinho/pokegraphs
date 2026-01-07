@@ -1,0 +1,122 @@
+digraph PokemonGameGraph {
+    // Configurações gerais
+    rankdir=LR;
+    node [shape=box, style="rounded,filled", fontname="Arial", fontsize=10];
+    edge [fontname="Arial", fontsize=8];
+    graph [bgcolor=white];
+    
+    // Vértices (Localizações do Jogo)
+    n_1 [label="Choose your\nstarter", fillcolor="#FFD700", shape=ellipse, penwidth=2];
+    n0 [label="Route 1", fillcolor="#90EE90"];
+    n1 [label="Viridian\nForest", fillcolor="#228B22", fontcolor=white];
+    n2 [label="Mt. Moon", fillcolor="#A9A9A9"];
+    n3 [label="Viridian\nCity", fillcolor="#87CEEB"];
+    n4 [label="Pewter\nCity", fillcolor="#8B4513", fontcolor=white];
+    n5 [label="Cerulean\nCity", fillcolor="#4682B4", fontcolor=white];
+    n6 [label="Route 3", fillcolor="#98FB98"];
+    n7 [label="Route 25", fillcolor="#9ACD32"];
+    n8 [label="Power\nPlant", fillcolor="#FFD700"];
+    n9 [label="Lavender\nTown", fillcolor="#9370DB", fontcolor=white];
+    n10 [label="Celadon\nCity", fillcolor="#32CD32"];
+    n11 [label="Silph Co.", fillcolor="#C0C0C0"];
+    n12 [label="Safari\nZone", fillcolor="#F0E68C"];
+    n13 [label="Seafoam\nIslands", fillcolor="#00CED1"];
+    n14 [label="Cinnabar\nIsland", fillcolor="#FF6347"];
+    n15 [label="Victory\nRoad", fillcolor="#696969", fontcolor=white];
+    n16 [label="Indigo\nPlateau", fillcolor="#4B0082", fontcolor=white];
+    n17 [label="FINAL BOSS\nMEWTWO", fillcolor="#FF1493", shape=doubleoctagon, fontcolor=white, penwidth=3];
+    
+    // Arestas (Caminhos com Pokémon)
+    // Starters
+    n_1 -> n0 [label="Bulbasaur (×3)", color="#228B22", penwidth=2];
+    n_1 -> n0 [label="Charmander (×3)", color="#FF4500", penwidth=2];
+    n_1 -> n0 [label="Squirtle (×3)", color="#4169E1", penwidth=2];
+    
+    // Route 1 (0)
+    n0 -> n1 [label="Raticate (×3)"];
+    n0 -> n3 [label="Pidgey (×2)"];
+    n0 -> n3 [label="Pikachu (×3)"];
+    
+    // Viridian Forest (1)
+    n1 -> n4 [label="Caterpie (×1)"];
+    n1 -> n4 [label="Beedrill (×3)"];
+    n1 -> n2 [label="Pidgeotto (×3)"];
+    
+    // Mt. Moon (2)
+    n2 -> n5 [label="Geodude (×2)"];
+    n2 -> n5 [label="Golbat (×4)"];
+    n2 -> n6 [label="Spearow (×2)"];
+    
+    // Viridian City (3)
+    n3 -> n1 [label="Nidoran♀ (×2)"];
+    n3 -> n2 [label="Ekans (×2)"];
+    n3 -> n4 [label="Raticate (×3)"];
+    
+    // Pewter City (4)
+    n4 -> n5 [label="Jigglypuff (×2)"];
+    n4 -> n2 [label="Ekans (×2)"];
+    n4 -> n6 [label="Sandslash (×4)"];
+    
+    // Cerulean City (5)
+    n5 -> n7 [label="Cloyster (×5)"];
+    n5 -> n8 [label="Weezing (×4)"];
+    n5 -> n9 [label="Ninetales (×5)"];
+    
+    // Route 3 (6)
+    n6 -> n5 [label="Clefairy (×2)"];
+    n6 -> n5 [label="Nidorina (×3)"];
+    n6 -> n7 [label="Exeggutor (×6)"];
+    
+    // Route 25 (7)
+    n7 -> n9 [label="Golbat (×4)"];
+    n7 -> n8 [label="Seadra (×3)"];
+    n7 -> n10 [label="Poliwhirl (×3)"];
+    
+    // Power Plant (8)
+    n8 -> n11 [label="Kingler (×5)"];
+    n8 -> n10 [label="Victreebel (×5)"];
+    n8 -> n12 [label="Dodrio (×4)"];
+    
+    // Lavender Town (9)
+    n9 -> n8 [label="Rapidash (×5)"];
+    n9 -> n10 [label="Machoke (×3)"];
+    n9 -> n10 [label="Snorlax (×8)"];
+    
+    // Celadon City (10)
+    n10 -> n11 [label="Slowbro (×5)"];
+    n10 -> n12 [label="Dewgong (×5)"];
+    n10 -> n13 [label="Magneton (×4)"];
+    
+    // Silph Co. (11)
+    n11 -> n12 [label="Slowpoke (×3)"];
+    n11 -> n14 [label="Poliwrath (×5)"];
+    n11 -> n14 [label="Cubone (×2)"];
+    
+    // Safari Zone (12)
+    n12 -> n14 [label="Hitmonlee (×5)"];
+    n12 -> n14 [label="Seel (×2)"];
+    n12 -> n13 [label="Marowak (×4)"];
+    
+    // Seafoam Islands (13)
+    n13 -> n14 [label="Seaking (×3)"];
+    n13 -> n14 [label="Kadabra (×3)"];
+    n13 -> n14 [label="Shellder (×2)"];
+    
+    // Cinnabar Island (14)
+    n14 -> n15 [label="Krabby (×2)"];
+    n14 -> n15 [label="Goldeen (×1)"];
+    n14 -> n16 [label="Grimer (×3)"];
+    
+    // Victory Road (15)
+    n15 -> n16 [label="Mr. Mime (×4)"];
+    n15 -> n16 [label="Machoke (×3)"];
+    n15 -> n16 [label="Tangela (×3)"];
+    
+    // Indigo Plateau (16) -> Final Boss (17)
+    n16 -> n17 [label="MEWTWO (×9)\nBOSS FINAL", color="#FF1493", penwidth=4, fontcolor="#FF1493", fontsize=10];
+    
+    // Título
+    labelloc="t";
+    label=<<B>Pokémon Graphs - Grafo de Localização</B><BR/>Estrutura do jogo mostrando caminhos e Pokémon encontrados>;
+    fontsize=14;
+}
